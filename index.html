@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chiosco Ticino — Cucina di pesce sul fiume, Oleggio</title>
+  <meta name="description" content="Chiosco Ticino a Oleggio (NO): un chiosco informale direttamente sul fiume Ticino. Frittura di pesce, spaghetti allo scoglio, tavoli all'aperto e relax tra il verde. Aperto tutti i giorni tranne il martedì." />
+  <meta name="theme-color" content="#0d5560" />
+  <meta name="author" content="Chiosco Ticino" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="Chiosco Ticino — Cucina di pesce sul fiume Ticino" />
+  <meta property="og:description" content="Un chiosco sul fiume a Oleggio: frittura di pesce, primi di mare e tavoli all'aperto tra il verde e le rapide del Ticino." />
+  <meta property="og:image" content="assets/img/river-forest.jpg" />
+  <meta property="og:locale" content="it_IT" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/favicon.svg" />
+
+  <!-- Fonts (progressive enhancement, con fallback di sistema) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Dati strutturati per i motori di ricerca -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Chiosco Ticino",
+    "servesCuisine": ["Italiana", "Pesce", "Frittura di pesce"],
+    "priceRange": "€€",
+    "image": "assets/img/river-forest.jpg",
+    "telephone": "+390321936850",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Via Gallarate, 148",
+      "addressLocality": "Oleggio",
+      "addressRegion": "NO",
+      "postalCode": "28047",
+      "addressCountry": "IT"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "08:30", "closes": "19:00" }
+    ],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.2", "reviewCount": "970" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Salta al contenuto</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Chiosco Ticino — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38">
+            <path d="M4 26c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3v6H4z" fill="currentColor" opacity=".35"/>
+            <path d="M4 30c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3v4H4z" fill="currentColor" opacity=".7"/>
+            <path d="M26 12c-6 0-11 3-13 6 2 3 7 6 13 6 2 0 4-.4 5.6-1L28 18l3.6-5C30 12.4 28 12 26 12z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Chiosco Ticino</strong>
+          <small>sul fiume · Oleggio</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigazione principale">
+        <ul>
+          <li><a href="#about">Chi siamo</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Galleria</a></li>
+          <li><a href="#reviews">Recensioni</a></li>
+          <li><a href="#contact">Contatti</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-call header-cta" href="tel:+390321936850">
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2a1 1 0 011-.24c1.1.36 2.3.55 3.5.55a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.2.2 2.4.55 3.5a1 1 0 01-.24 1z"/></svg>
+        <span>0321 936850</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero-media">
+        <img src="assets/img/river-forest.jpg" alt="Le acque limpide e le leggere rapide del fiume Ticino tra i boschi" fetchpriority="high" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Oleggio · Provincia di Novara</p>
+        <h1>Il chiosco<br />sul fiume Ticino</h1>
+        <p class="hero-lead">
+          Frittura di pesce croccante, primi di mare e tavoli all'aperto
+          proprio sulla riva, tra il verde e il fruscio dell'acqua.
+          Informale, genuino, dal 1975.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">Scopri il menu</a>
+          <a class="btn btn-ghost" href="#contact">Dove siamo &amp; orari</a>
+        </div>
+
+        <ul class="hero-badges">
+          <li>
+            <span class="stars" aria-hidden="true">★★★★<span class="half">★</span></span>
+            <span><strong>4,2</strong> su Google · 970 recensioni</span>
+          </li>
+          <li><span class="dot" aria-hidden="true"></span> Aperto oggi 08:30 – 19:00</li>
+          <li><span class="dot" aria-hidden="true"></span> #1 dei ristoranti a Oleggio</li>
+        </ul>
+      </div>
+
+      <a href="#features" class="scroll-cue" aria-label="Scorri verso il basso">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===================== FEATURES ===================== -->
+    <section class="features" id="features" aria-label="Perché scegliere il Chiosco Ticino">
+      <div class="container features-grid">
+        <article class="feature">
+          <div class="feature-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M2 15c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2v2c-2 0-2 2-4 2s-2-2-4-2-2 2-4 2-2-2-4-2-2 2-4 2zm0 4c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2v2c-2 0-2 2-4 2s-2-2-4-2-2 2-4 2-2-2-4-2-2 2-4 2z"/></svg>
+          </div>
+          <h3>Direttamente sul fiume</h3>
+          <p>Un affaccio unico sulle leggere rapide del Ticino, con ampio spazio verde per passeggiare e prendere il sole.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M20 10c-5 0-9 3-11 5C7 13 4 11 2 11c0 2 1 4 3 5-2 1-3 3-3 5 2 0 5-2 7-4 2 2 6 5 11 5 0-2-1-3-2-4l3-3-3-3c1-1 2-2 2-2z"/><circle cx="16" cy="12" r="1" fill="#fff"/></svg>
+          </div>
+          <h3>Cucina di pesce</h3>
+          <p>Frittura mista, calamari, pesciolini e spaghetti allo scoglio. La specialità? Il fritto caldo e leggero, come una volta.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M12 2a7 7 0 00-7 7c0 1.5.5 2.8 1.3 3.9L12 22l5.7-9.1A6.9 6.9 0 0019 9a7 7 0 00-7-7zm0 5a2 2 0 110 4 2 2 0 010-4z"/></svg>
+          </div>
+          <h3>Tavoli all'aperto</h3>
+          <p>Mangi all'ombra dei grandi alberi o al sole, con vista sull'acqua. Take-away di patatine e panini per il pic-nic.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M5 11l1.5-4.5A2 2 0 018.4 5h7.2a2 2 0 011.9 1.5L19 11h1a1 1 0 011 1v5a1 1 0 01-1 1h-1v1a1 1 0 01-2 0v-1H7v1a1 1 0 01-2 0v-1H4a1 1 0 01-1-1v-5a1 1 0 011-1zm2.2 0h9.6l-1-3H8.2z"/><circle cx="7.5" cy="14.5" r="1.2" fill="#fff"/><circle cx="16.5" cy="14.5" r="1.2" fill="#fff"/></svg>
+          </div>
+          <h3>Parcheggio &amp; relax</h3>
+          <p>Ampio parcheggio, area campeggio e prati per i bambini. Il posto giusto per una giornata sul fiume senza pensieri.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img src="assets/img/terrace.jpg" alt="Tavoli apparecchiati sulla terrazza affacciata sull'acqua al tramonto" loading="lazy" />
+          <img class="about-media-2" src="assets/img/river-pines.jpg" alt="Il fiume Ticino tra i boschi e le colline" loading="lazy" />
+          <div class="about-stat">
+            <strong>50</strong>
+            <span>anni sul Ticino</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <p class="eyebrow">Chi siamo</p>
+          <h2>Un chiosco genuino, con i piedi nell'acqua</h2>
+          <p>
+            Il Chiosco Ticino è un locale informale e accogliente, immerso nel verde di
+            un'area attrezzata proprio sulla riva del fiume, a Oleggio. Qui il tempo
+            rallenta: si arriva per una passeggiata, un bagno nelle acque fresche o
+            semplicemente per rilassarsi al sole, e si resta per la buona cucina.
+          </p>
+          <p>
+            In cucina prepariamo ogni giorno piatti della tradizione italiana con il
+            pesce come protagonista — dalla frittura mista agli spaghetti alle vongole —
+            in porzioni generose e a prezzi onesti. Il personale è cordiale, l'atmosfera
+            è quella semplice e rilassata di un chiosco di fiume, come piace a noi.
+          </p>
+
+          <ul class="about-list">
+            <li><span aria-hidden="true">✓</span> Prezzi onesti e porzioni abbondanti</li>
+            <li><span aria-hidden="true">✓</span> Frittura di pesce, panini e take-away</li>
+            <li><span aria-hidden="true">✓</span> Grande spazio verde e area campeggio</li>
+            <li><span aria-hidden="true">✓</span> Accessibile · pagamenti con carta</li>
+          </ul>
+
+          <a class="btn btn-primary" href="#contact">Vieni a trovarci</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MENU ===================== -->
+    <section class="menu" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">In tavola</p>
+          <h2>Il nostro menu</h2>
+          <p class="section-sub">
+            Cucina di pesce semplice e ben fatta. I piatti seguono la disponibilità del
+            giorno; i prezzi sono indicativi e possono variare stagionalmente.
+          </p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Categorie del menu">
+          <button class="menu-tab is-active" role="tab" aria-selected="true" data-cat="antipasti">Antipasti</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-cat="fritti">Fritti</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-cat="primi">Primi</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-cat="secondi">Secondi</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-cat="dolci">Dolci</button>
+        </div>
+
+        <div class="menu-body">
+          <div class="menu-list">
+            <!-- ANTIPASTI -->
+            <div class="menu-panel is-active" data-cat="antipasti">
+              <div class="menu-item">
+                <div class="mi-head"><h4>Antipasto misto di pesce</h4><span class="price">€14</span></div>
+                <p>Selezione di mare della casa, fresca e ben condita.</p>
+              </div>
+              <div class="menu-item">
+                <div class="mi-head"><h4>Insalata di mare</h4><span class="price">€12</span></div>
+                <p>Polpo, seppie e gamberetti con olio, limone e prezzemolo.</p>
+              </div>
+              <div class="menu-item">
+                <div class="mi-head"><h4>Verdure grigliate</h4><span class="price">€7</span></div>
+                <p>Verdure di stagione alla griglia, olio extravergine.</p>
+              </div>
+              <div class="menu-item">
+                <div class="mi-head"><h4>Verdure pastellate</h4><span class="price">€7</span></div>
+                <p>Croccanti e leggere, fritte al momento.</p>
+              </div>
+            </div>
+
+            <!-- FRITTI -->
+            <div class="menu-panel" data-cat="fritti">
+              <div class="menu-item featured">
+                <div class="mi-head"><h4>Fritto misto di pesce <em>· specialità</em></h4><span class="price">€16</span></div>
+                <p>Il nostro piatto simbolo: calamari, pesciolini e gamberi, caldo e leggero.</p>
+              </div>
+              <div class="menu-item">
+                <div class="mi-head"><h4>Fritto di calamari</h4><span class="price">€14</span></div>
+                <p>Anelli di calamaro dorati, con limone e salsa.</p>
+              </div>
+              <div class="menu-item">
+                <div class="mi-head"><h4>Pesciolini fritti</h4><span class="price">€12</span></div>
+                <p>Un classico del fiume, croccanti da gustare con le mani.</p>
+              </div>
+              <div class="menu-item">
+                <div class="mi-head"><h4>Patatine fritte</h4><span class="price">€5</span></div>
+                <p>Disponibili anche da asporto, perfette per il pic-nic.</p>
+              </div>
+            </div>
+
+            <!-- PRIMI -->
+            <div class="menu-panel" data-cat="primi">
+              <div class="menu-item">
+                <div class="mi-head"><h4>Spaghetti alle vongole veraci</h4><span class="price">€13</span></div>
+                <p>Aglio, olio, prezzemolo e vongole aperte al momento.</p>
+              </div>
+              <div class="menu-item featured">
+                <div class="mi-head"><h4>Spaghetti allo scoglio <em>· specialità</em></h4><span class="price">€15</span></div>
+                <p>Un tripudio di mare in un sugo profumato di pomodoro fresco.</p>
+              </div>
+              <div class="menu-item">
+                <div class="mi-head"><h4>Risotto ai frutti di mare</h4><span class="price">€14</span></div>
+                <p>Cremoso e mantecato, con il pesce del giorno.</p>
+              </div>
+              <div class="menu-item">
+                <div class="mi-head"><h4>Spaghetti al ragù</h4><span class="price">€10</span></div>
+                <p>Per chi preferisce la terra: ragù di carne della casa.</p>
+              </div>
+            </div>
+
+            <!-- SECONDI -->
+            <div class="menu-panel" data-cat="secondi">
+              <div class="menu-item">
+                <div class="mi-head"><h4>Grigliata di pesce</h4><span class="price">€18</span></div>
+                <p>Pescato del giorno alla griglia con contorno di stagione.</p>
+              </div>
+              <div class="menu-item">
+                <div class="mi-head"><h4>Sogliola alla mugnaia</h4><span class="price">€16</span></div>
+                <p>Delicata, al burro e limone, come vuole la tradizione.</p>
+              </div>
+              <div class="menu-item">
+                <div class="mi-head"><h4>Hamburger di carne e patatine</h4><span class="price">€12</span></div>
+                <p>Manzo alla griglia con patatine fritte croccanti.</p>
+              </div>
+              <div class="menu-item">
+                <div class="mi-head"><h4>Panino del chiosco</h4><span class="price">€8</span></div>
+                <p>Farcito a scelta, ideale da gustare ai tavoli all'aperto.</p>
+              </div>
+            </div>
+
+            <!-- DOLCI -->
+            <div class="menu-panel" data-cat="dolci">
+              <div class="menu-item featured">
+                <div class="mi-head"><h4>Semifreddo al pistacchio</h4><span class="price">€6</span></div>
+                <p>Fresco e cremoso, il dolce più amato dai nostri ospiti.</p>
+              </div>
+              <div class="menu-item">
+                <div class="mi-head"><h4>Tiramisù della casa</h4><span class="price">€5</span></div>
+                <p>Preparato secondo la nostra ricetta di sempre.</p>
+              </div>
+              <div class="menu-item">
+                <div class="mi-head"><h4>Gelato artigianale</h4><span class="price">€4</span></div>
+                <p>Gusti di stagione, anche in coppetta da passeggio.</p>
+              </div>
+            </div>
+          </div>
+
+          <figure class="menu-figure">
+            <img data-cat-img="antipasti" src="assets/img/antipasto.jpg" alt="Polpo alla griglia con pomodorini, un antipasto di mare" loading="lazy" />
+            <img data-cat-img="fritti" class="hidden" src="assets/img/fritto-misto.jpg" alt="Fritto misto di pesce con patatine e limone" loading="lazy" />
+            <img data-cat-img="primi" class="hidden" src="assets/img/vongole.jpg" alt="Spaghetti alle vongole" loading="lazy" />
+            <img data-cat-img="secondi" class="hidden" src="assets/img/seafood.jpg" alt="Secondo di pesce alla griglia" loading="lazy" />
+            <img data-cat-img="dolci" class="hidden" src="assets/img/dessert.jpg" alt="Semifreddo al pistacchio in coppetta" loading="lazy" />
+            <figcaption>Piatti preparati al momento · cucina a vista</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Un assaggio</p>
+          <h2>Galleria</h2>
+          <p class="section-sub">Il fiume, i piatti e l'atmosfera del chiosco.</p>
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <button class="g-item g-tall" data-full="assets/img/river-forest.jpg" data-caption="Le rapide del Ticino tra i boschi">
+          <img src="assets/img/river-forest.jpg" alt="Le rapide del fiume Ticino" loading="lazy" />
+        </button>
+        <button class="g-item" data-full="assets/img/fritto-misto.jpg" data-caption="Fritto misto croccante">
+          <img src="assets/img/fritto-misto.jpg" alt="Fritto misto di pesce" loading="lazy" />
+        </button>
+        <button class="g-item" data-full="assets/img/vongole.jpg" data-caption="Spaghetti alle vongole veraci">
+          <img src="assets/img/vongole.jpg" alt="Spaghetti alle vongole" loading="lazy" />
+        </button>
+        <button class="g-item g-wide" data-full="assets/img/terrace.jpg" data-caption="La terrazza sull'acqua">
+          <img src="assets/img/terrace.jpg" alt="Terrazza affacciata sull'acqua" loading="lazy" />
+        </button>
+        <button class="g-item" data-full="assets/img/calamari.jpg" data-caption="Calamari fritti con salsa">
+          <img src="assets/img/calamari.jpg" alt="Calamari fritti" loading="lazy" />
+        </button>
+        <button class="g-item" data-full="assets/img/dining.jpg" data-caption="Tavolate tra amici">
+          <img src="assets/img/dining.jpg" alt="Persone che pranzano ai tavoli" loading="lazy" />
+        </button>
+        <button class="g-item" data-full="assets/img/seafood.jpg" data-caption="Secondo di pesce">
+          <img src="assets/img/seafood.jpg" alt="Secondo di pesce impiattato" loading="lazy" />
+        </button>
+        <button class="g-item" data-full="assets/img/river-pines.jpg" data-caption="Il fiume tra i pini">
+          <img src="assets/img/river-pines.jpg" alt="Il fiume tra i pini" loading="lazy" />
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================== REVIEWS ===================== -->
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">La parola agli ospiti</p>
+          <h2>Cosa dicono di noi</h2>
+          <div class="rating-summary">
+            <span class="rating-num">4,2</span>
+            <span class="stars big" aria-hidden="true">★★★★<span class="half">★</span></span>
+            <span class="rating-count">basato su 970+ recensioni Google</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <blockquote class="review">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <p>«Frittura di pesce, patatine e insalata mista! Prezzi onesti e la cameriera gentilissima.»</p>
+            <footer>— Marco R.</footer>
+          </blockquote>
+          <blockquote class="review">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <p>«Bel posto attaccato al Ticino dove gustare non tante cose ma comunque buone. Da tornare.»</p>
+            <footer>— Giulia P.</footer>
+          </blockquote>
+          <blockquote class="review">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <p>«Ambiente piacevole, rilassante, con personale gentile e accogliente. Ideale d'estate.»</p>
+            <footer>— Alessandro T.</footer>
+          </blockquote>
+        </div>
+
+        <p class="reviews-cta">
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Chiosco+Ticino+Oleggio" target="_blank" rel="noopener">Leggi tutte le recensioni su Google</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Vieni a trovarci</p>
+          <h2>Dove siamo &amp; orari</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="info-block">
+              <h3>Indirizzo</h3>
+              <p>Via Gallarate, 148<br />28047 Oleggio (NO) · Piemonte</p>
+              <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&query=Chiosco+Ticino+Via+Gallarate+148+Oleggio" target="_blank" rel="noopener">Indicazioni stradali →</a>
+            </div>
+
+            <div class="info-block">
+              <h3>Contatti</h3>
+              <p>
+                <a href="tel:+390321936850">+39 0321 936850</a><br />
+                <a href="https://www.facebook.com/maratrottercocco/" target="_blank" rel="noopener">Seguici su Facebook</a>
+              </p>
+            </div>
+
+            <div class="info-block">
+              <h3>Orari di apertura</h3>
+              <table class="hours" id="hours">
+                <tbody>
+                  <tr data-day="1"><th>Lunedì</th><td>08:30 – 19:00</td></tr>
+                  <tr data-day="2"><th>Martedì</th><td class="closed">Chiuso</td></tr>
+                  <tr data-day="3"><th>Mercoledì</th><td>08:30 – 19:00</td></tr>
+                  <tr data-day="4"><th>Giovedì</th><td>08:30 – 19:00</td></tr>
+                  <tr data-day="5"><th>Venerdì</th><td>08:30 – 19:00</td></tr>
+                  <tr data-day="6"><th>Sabato</th><td>08:30 – 19:00</td></tr>
+                  <tr data-day="0"><th>Domenica</th><td>08:30 – 19:00</td></tr>
+                </tbody>
+              </table>
+              <p class="hours-note">Gli orari possono variare in base alla stagione e al meteo.</p>
+            </div>
+
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="tel:+390321936850">Chiama ora</a>
+              <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Chiosco+Ticino+Oleggio" target="_blank" rel="noopener">Apri in Maps</a>
+            </div>
+          </div>
+
+          <div class="contact-map">
+            <iframe
+              title="Mappa — Chiosco Ticino, Via Gallarate 148, Oleggio"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=8.6250%2C45.5850%2C8.6800%2C45.6150&amp;layer=mapnik&amp;marker=45.6000%2C8.6525"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <a class="map-fallback" href="https://www.google.com/maps/search/?api=1&query=Chiosco+Ticino+Oleggio" target="_blank" rel="noopener">Visualizza su Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="34" height="34">
+            <path d="M4 26c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3v6H4z" fill="currentColor" opacity=".35"/>
+            <path d="M4 30c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3v4H4z" fill="currentColor" opacity=".7"/>
+            <path d="M26 12c-6 0-11 3-13 6 2 3 7 6 13 6 2 0 4-.4 5.6-1L28 18l3.6-5C30 12.4 28 12 26 12z" fill="currentColor"/>
+          </svg>
+        </span>
+        <div>
+          <strong>Chiosco Ticino</strong>
+          <p>Cucina di pesce sul fiume · Oleggio (NO)</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navigazione footer">
+        <a href="#about">Chi siamo</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Galleria</a>
+        <a href="#reviews">Recensioni</a>
+        <a href="#contact">Contatti</a>
+      </nav>
+
+      <div class="footer-contact">
+        <a href="tel:+390321936850">+39 0321 936850</a>
+        <span>Via Gallarate, 148 — 28047 Oleggio (NO)</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Chiosco Ticino. Tutti i diritti riservati.</p>
+      <p class="footer-credit">Un chiosco sul fiume, dal 1975.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Immagine ingrandita">
+    <button class="lb-close" id="lb-close" aria-label="Chiudi">&times;</button>
+    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Precedente">&#8249;</button>
+    <figure>
+      <img id="lb-img" src="" alt="" />
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" id="lb-next" aria-label="Successiva">&#8250;</button>
+  </div>
+
+  <!-- Back to top -->
+  <button class="to-top" id="to-top" aria-label="Torna su">↑</button>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

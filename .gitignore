@@ -1,0 +1,14 @@
+# dipendenze / build
+node_modules/
+dist/
+
+# sistema
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+
+# log
+*.log
