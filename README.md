@@ -39,10 +39,37 @@ Si apre con un doppio clic o si pubblica su qualsiasi hosting statico
 - **Orari:** 08:30 – 19:00 · chiuso il martedì
 - **Cucina:** pesce, frittura, primi di mare · prezzi indicativi
 
-## Pubblicazione con GitHub Pages
+## Pubblicazione su Cloudflare Pages
+
+Trattandosi di un sito statico, **non serve alcun comando di build**.
+
+### Metodo consigliato — collegando il repository Git
+
+1. Vai su **Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect to Git**
+2. Seleziona il repository `acquadrotia-alt/kiosko-ticino`
+3. Impostazioni di build:
+   - **Framework preset:** `None`
+   - **Build command:** *(lascia vuoto)*
+   - **Build output directory:** `/`
+4. **Save and Deploy** — il sito sarà online su `https://<progetto>.pages.dev`
+5. (Opzionale) *Custom domains* → aggiungi `chioscoticino.com`
+
+Ogni push sul branch aggiorna automaticamente il sito.
+
+### Metodo alternativo — da riga di comando (Wrangler)
+
+```bash
+# richiede un CLOUDFLARE_API_TOKEN con permesso "Cloudflare Pages: Edit"
+npx wrangler pages deploy . --project-name=chiosco-ticino
+```
+
+Il file `_headers` configura cache e intestazioni di sicurezza ed è letto
+automaticamente da Cloudflare Pages.
+
+## Pubblicazione con GitHub Pages (alternativa)
 
 1. Impostazioni del repository → *Pages*
-2. *Source*: branch `main` (o quello desiderato), cartella `/root`
+2. *Source*: branch desiderato, cartella `/root`
 3. Il sito sarà online all'indirizzo indicato da GitHub
 
 ## Note
